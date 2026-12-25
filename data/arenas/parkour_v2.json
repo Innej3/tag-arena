@@ -1,0 +1,38 @@
+{
+  "name": "parkour_v2",
+  "size": [26, 26],
+  "wall_height": 4.0,
+  "episode_seconds": 18.0,
+  "notes": "Four quadrants split by walls running from the central deck to 1.6 m short of the outer wall (doorways at the ends). Each arm mixes a 2 m climbable/vaultable wall, a bar to slide under (bottom 1.0 m) and a 3 m tall wall, in a different order per arm, so crossing between quadrants is either a parkour shortcut or a run round to the doorway. Quadrants: pillars to juke round, crates to hop, ice. Ramp up to the 2 m deck from +z.",
+  "ice": [
+    {"pos": [9.5, -10.0], "size": [5, 4]},
+    {"pos": [-9.5, 10.0], "size": [5, 4]}
+  ],
+  "blocks": [
+    {"kind": "deck", "pos": [0, 1.0, 0], "size": [4, 2, 4]},
+    {"kind": "ramp", "pos": [-1.0, 0.86, 4.5], "size": [1.6, 0.3, 5.385], "rot": [21.8, 0, 0]},
+
+    {"kind": "wall", "pos": [3.75, 1.0, 0], "size": [3.5, 2, 0.4]},
+    {"kind": "bar",  "pos": [6.75, 2.0, 0], "size": [2.5, 2, 0.4]},
+    {"kind": "tall", "pos": [9.7, 1.5, 0],  "size": [3.4, 3, 0.4]},
+
+    {"kind": "tall", "pos": [-3.75, 1.5, 0], "size": [3.5, 3, 0.4]},
+    {"kind": "wall", "pos": [-6.75, 1.0, 0], "size": [2.5, 2, 0.4]},
+    {"kind": "bar",  "pos": [-9.7, 2.0, 0],  "size": [3.4, 2, 0.4]},
+
+    {"kind": "bar",  "pos": [0, 2.0, -3.75], "size": [0.4, 2, 3.5]},
+    {"kind": "tall", "pos": [0, 1.5, -6.75], "size": [0.4, 3, 2.5]},
+    {"kind": "wall", "pos": [0, 1.0, -9.7],  "size": [0.4, 2, 3.4]},
+
+    {"kind": "wall", "pos": [0.6, 1.0, 3.75], "size": [0.4, 2, 3.5]},
+    {"kind": "bar",  "pos": [0.6, 2.0, 6.75], "size": [0.4, 2, 2.5]},
+    {"kind": "tall", "pos": [0.6, 1.5, 9.7],  "size": [0.4, 3, 3.4]},
+
+    {"kind": "pillar", "pos": [6.5, 1.5, -6.5], "size": [1.5, 3, 1.5]},
+    {"kind": "pillar", "pos": [-6.5, 1.5, 6.5], "size": [1.5, 3, 1.5]},
+    {"kind": "crate", "pos": [-6.5, 0.3, -6.5], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [6.5, 0.3, 6.5],   "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [4.0, 0.3, -10.0], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [-10.0, 0.3, -4.0], "size": [1.2, 0.6, 1.2]}
+  ]
+}

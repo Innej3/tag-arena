@@ -1,0 +1,18 @@
+{
+  "name": "box_v1",
+  "size": [24, 24],
+  "wall_height": 4.0,
+  "blocks": [
+    {"kind": "pillar", "pos": [-6, 1.5, -6], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [6, 1.5, -6], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [-6, 1.5, 6], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [6, 1.5, 6], "size": [2, 3, 2]},
+    {"kind": "platform", "pos": [0, 0.5, 0], "size": [3, 1, 3]},
+    {"kind": "crate", "pos": [0, 0.3, -8.5], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [0, 0.3, 8.5], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [-8.5, 0.3, 0], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [8.5, 0.3, 0], "size": [1.2, 0.6, 1.2]},
+    {"kind": "wall", "pos": [-3.5, 1.0, -2.5], "size": [4, 2, 0.4]},
+    {"kind": "wall", "pos": [3.5, 1.0, 2.5], "size": [4, 2, 0.4]}
+  ]
+}

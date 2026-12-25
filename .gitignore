@@ -1,0 +1,8 @@
+.venv/
+game/.godot/
+runs/
+__pycache__/
+*.pyc
+out/
+art/build/*.png
+art/build/*.blend1

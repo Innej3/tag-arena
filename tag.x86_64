@@ -1,0 +1,4 @@
+#!/bin/sh
+# Launcher used by godot_rl (it needs an .x86_64 path). Runs the project directly.
+HERE="$(dirname "$(realpath "$0")")"
+exec "${GODOT:-$HOME/Downloads/Godot_v4.5.1-stable_linux.x86_64}" --path "$HERE/game" "$@"

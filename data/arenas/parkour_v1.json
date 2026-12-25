@@ -1,0 +1,36 @@
+{
+  "name": "parkour_v1",
+  "size": [26, 26],
+  "wall_height": 4.0,
+  "episode_seconds": 18.0,
+  "notes": "tall/pillar = 3 m (not climbable); wall/deck = 2 m (climbable); bar bottom 1.0 m (slide under); crate 0.6 m (jump); ramp 22 deg up to the deck from +z.",
+  "blocks": [
+    {"kind": "pillar", "pos": [-8.5, 1.5, -8.5], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [8.5, 1.5, -8.5], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [-8.5, 1.5, 8.5], "size": [2, 3, 2]},
+    {"kind": "pillar", "pos": [8.5, 1.5, 8.5], "size": [2, 3, 2]},
+
+    {"kind": "deck", "pos": [0, 1.0, 0], "size": [4, 2, 4]},
+    {"kind": "ramp", "pos": [0, 0.86, 4.5], "size": [3, 0.3, 5.385], "rot": [21.8, 0, 0]},
+
+    {"kind": "tall", "pos": [-11.5, 1.5, -4.5], "size": [3, 3, 0.4]},
+    {"kind": "bar",  "pos": [-8.75, 2.0, -4.5], "size": [2.5, 2.0, 0.4]},
+    {"kind": "tall", "pos": [-6.25, 1.5, -4.5], "size": [2.5, 3, 0.4]},
+
+    {"kind": "tall", "pos": [11.5, 1.5, 4.5], "size": [3, 3, 0.4]},
+    {"kind": "bar",  "pos": [8.75, 2.0, 4.5], "size": [2.5, 2.0, 0.4]},
+    {"kind": "tall", "pos": [6.25, 1.5, 4.5], "size": [2.5, 3, 0.4]},
+
+    {"kind": "wall", "pos": [-3.5, 1.0, -8.5], "size": [5, 2, 0.4]},
+    {"kind": "wall", "pos": [4.5, 1.0, 9.0], "size": [5, 2, 0.4]},
+    {"kind": "wall", "pos": [9.5, 1.0, -1.0], "size": [0.4, 2, 5]},
+    {"kind": "wall", "pos": [-9.5, 1.0, 1.0], "size": [0.4, 2, 5]},
+
+    {"kind": "crate", "pos": [-4.5, 0.3, 4.5], "size": [1.2, 0.6, 1.2]},
+    {"kind": "crate", "pos": [4.5, 0.3, -4.5], "size": [1.2, 0.6, 1.2]}
+  ],
+  "ice": [
+    {"pos": [0, -11], "size": [8, 3]},
+    {"pos": [-6, 11], "size": [6, 3]}
+  ]
+}
